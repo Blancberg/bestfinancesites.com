@@ -107,7 +107,8 @@ ul, ol {
     align-items: center;
 }
 
-.logo h1 {
+.logo h1,
+.logo .site-name {
     font-family: var(--serif-font);
     font-size: 3.2rem;
     margin: 0;
